@@ -11,7 +11,7 @@ Governance documents of the **Journal of Open Source Hardware (JOSH)**: who runs
 
 The journal's editorial policies (aims and scope, peer review, ethics, conflicts of interest, and the guides for authors, reviewers and editors) are published at **<https://josh-journal.github.io/josh/>**, from the [`docs/`](https://github.com/josh-journal/josh/tree/main/docs) folder of the main repository.
 
-JOSH is an independent initiative and is not affiliated with Open Journals.
+JOSH is an independent journal and is not affiliated with Open Journals.
 
 Contact: `contact@josh-journal.online`.
 
